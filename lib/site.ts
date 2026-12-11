@@ -8,6 +8,8 @@ export const site = {
   phoneDisplay: "723 304 631",
   email: "Miroslavtison@seznam.cz",
   emailHref: "mailto:Miroslavtison@seznam.cz",
+  /** Pro tlačítka „Napsat“: předmět předvyplněný, ať je poptávka hned poznat. */
+  inquiryHref: "mailto:Miroslavtison@seznam.cz?subject=Popt%C3%A1vka%20z%20webu",
   city: "Hrušovany nad Jevišovkou",
   /** 6. pád pro věty typu "v Hrušovanech nad Jevišovkou". */
   cityLocative: "Hrušovanech nad Jevišovkou",
@@ -16,7 +18,8 @@ export const site = {
   region: "Jihomoravský kraj",
   ico: "72452854",
   since: 2005,
-  years: 20,
+  /** Počítá se z roku založení, ať číslo na webu nezastará. */
+  years: new Date().getFullYear() - 2005,
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://tison-instalater.vercel.app",
 } as const;
 

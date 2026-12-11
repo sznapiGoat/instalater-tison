@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, Phone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
+import { PhoneCTA } from "@/components/site/PhoneCTA";
+import { buttonVariants } from "@/components/ui/button";
 import { services } from "@/lib/services";
 import { site } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
   title: { absolute: `Stránka nenalezena | ${site.name}` },
@@ -13,11 +16,6 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <section className="relative overflow-hidden bg-navy-deep text-white">
-      <div className="grid-texture absolute inset-0 opacity-60" aria-hidden />
-      <div
-        className="absolute inset-0 bg-[radial-gradient(90%_80%_at_70%_10%,rgba(46,155,214,.2),transparent_60%)]"
-        aria-hidden
-      />
       <div className="shell relative flex min-h-[78vh] flex-col justify-center pb-20 pt-[136px]">
         <p
           className="font-display font-extrabold leading-[0.85] text-white/10"
@@ -34,19 +32,13 @@ export default function NotFound() {
         </p>
 
         <div className="mt-9 flex flex-wrap items-center gap-3">
-          <a
-            href={site.phoneHref}
-            className="inline-flex h-[3.25rem] items-center gap-2.5 bg-signal px-7 font-display font-semibold text-white transition-colors hover:bg-[#B81126]"
-          >
-            <Phone className="h-[1.05rem] w-[1.05rem]" strokeWidth={2.4} />
-            {site.phoneDisplay}
-          </a>
+          <PhoneCTA />
           <Link
             href="/"
-            className="group inline-flex h-[3.25rem] items-center gap-2 border border-white/25 bg-white/5 px-6 font-display font-semibold text-white transition-colors hover:border-white/60 hover:bg-white/10"
+            className={cn(buttonVariants({ variant: "ghostLight", size: "lg" }), "group px-6")}
           >
             Na úvodní stranu
-            <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-1" />
+            <ArrowRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5" />
           </Link>
         </div>
 

@@ -30,7 +30,7 @@ export function VanDetail({ focus, zoom = 1.9, alt, caption, accent }: Props) {
             style={{ transform: `scale(${zoom})`, transformOrigin: focus }}
           />
         </div>
-        <figcaption className="mt-4 flex max-w-2xl items-start gap-3 text-sm leading-relaxed text-steel">
+        <figcaption className="mt-4 flex max-w-xl items-start gap-3 text-sm leading-relaxed text-steel">
           <span aria-hidden className="mt-2 h-[3px] w-8 shrink-0" style={{ background: accent }} />
           {caption}
         </figcaption>

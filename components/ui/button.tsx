@@ -4,18 +4,21 @@ import { cva, type VariantProps } from "class-variance-authority";
 
 import { cn } from "@/lib/utils";
 
+/**
+ * Stisk: krátké zmenšení na 0.97 (100 ms), hover jen barva (150 ms).
+ * Při omezeném pohybu zůstane jen změna barvy.
+ */
 const buttonVariants = cva(
-  "inline-flex items-center justify-center gap-2 whitespace-nowrap font-display font-semibold transition-[transform,background-color,color,box-shadow] duration-200 disabled:pointer-events-none disabled:opacity-50 active:translate-y-px [&_svg]:shrink-0",
+  "inline-flex items-center justify-center gap-2 whitespace-nowrap font-display font-semibold transition-[transform,background-color,border-color,color] duration-150 ease-out select-none disabled:pointer-events-none disabled:opacity-50 motion-safe:active:scale-[0.97] motion-safe:active:duration-100 [&_svg]:shrink-0",
   {
     variants: {
       variant: {
-        primary:
-          "bg-signal text-white shadow-panel hover:bg-[#B81126] hover:shadow-lift",
-        navy: "bg-navy text-white shadow-panel hover:bg-navy-soft hover:shadow-lift",
+        primary: "bg-signal text-white hover:bg-signal-deep",
+        navy: "bg-navy text-white hover:bg-navy-soft",
         outline:
           "border border-line bg-paper text-ink hover:border-navy hover:text-navy",
         ghostLight:
-          "border border-white/25 bg-white/5 text-white hover:bg-white/15 hover:border-white/50",
+          "border border-white/40 bg-white/5 text-white hover:border-white/70 hover:bg-white/10",
         link: "text-navy underline-offset-4 hover:underline p-0 h-auto",
       },
       size: {

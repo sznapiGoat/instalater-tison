@@ -10,8 +10,9 @@ export type Photo = {
 };
 
 /**
- * Fotky z vlastních zakázek. Jsou v nízkém rozlišení, proto je nikde
- * nezvětšujeme přes zhruba 400 px na šířku a nedáváme je do velkých pásů.
+ * Fotky z vlastních zakázek. Jsou v nízkém rozlišení, proto je nezvětšujeme
+ * přes zhruba 400 px na šířku a nedáváme je do velkých pásů. Výjimka je velká
+ * dlaždice v PhotoGrid (feature), jen pro fotky na šířku s originálem 1350 px.
  * Všechny dlaždice mají stejný poměr 4:3, výřez řídí pole pos.
  */
 export const photos = {

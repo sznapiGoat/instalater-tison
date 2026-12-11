@@ -25,7 +25,7 @@ export function ProcessSteps() {
       <div className="shell">
         <div className="max-w-2xl">
           <h2 id="postup" className="display-lg">
-            Zastihla vás nepříjemná havárie?
+            Od zavolání po cenovou nabídku
           </h2>
           <p className="lede mt-5">
             Nemusíte hned vědět, co s tím. Stačí zavolat. Zbytek je náš postup,
@@ -41,7 +41,7 @@ export function ProcessSteps() {
             initial={{ scaleX: 0 }}
             whileInView={{ scaleX: 1 }}
             viewport={{ once: true, amount: 0.4 }}
-            transition={{ duration: reduced ? 0.01 : 1, ease: [0.4, 0, 0.2, 1] }}
+            transition={{ duration: reduced ? 0.01 : 0.8, ease: [0.22, 1, 0.36, 1] }}
           />
           <motion.span
             aria-hidden
@@ -49,7 +49,7 @@ export function ProcessSteps() {
             initial={{ scaleY: 0 }}
             whileInView={{ scaleY: 1 }}
             viewport={{ once: true, amount: 0.2 }}
-            transition={{ duration: reduced ? 0.01 : 1.1, ease: [0.4, 0, 0.2, 1] }}
+            transition={{ duration: reduced ? 0.01 : 0.8, ease: [0.22, 1, 0.36, 1] }}
           />
 
           {steps.map((s, i) => (
@@ -61,7 +61,8 @@ export function ProcessSteps() {
               viewport={{ once: true, amount: 0.4 }}
               transition={{
                 duration: reduced ? 0.01 : 0.5,
-                delay: reduced ? 0 : 0.15 + i * 0.18,
+                delay: reduced ? 0 : 0.1 + i * 0.08,
+                ease: [0.22, 1, 0.36, 1],
               }}
             >
               <span

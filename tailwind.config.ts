@@ -1,6 +1,8 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
+  // Na dotyku nezůstává hover "přilepený" po klepnutí.
+  future: { hoverOnlyWhenSupported: true },
   content: [
     "./app/**/*.{ts,tsx}",
     "./components/**/*.{ts,tsx}",
@@ -20,9 +22,11 @@ const config: Config = {
           deep: "#0A2340",
           soft: "#1B5490",
         },
-        signal: "#D2172E",
+        signal: {
+          DEFAULT: "#D2172E",
+          deep: "#B81126",
+        },
         azure: "#2E9BD6",
-        gold: "#E8B22C",
       },
       fontFamily: {
         display: ["var(--font-sans)", "system-ui", "sans-serif"],
@@ -32,14 +36,7 @@ const config: Config = {
         shell: "76rem",
       },
       boxShadow: {
-        panel: "0 1px 2px rgba(14,20,27,.05), 0 12px 32px -18px rgba(14,20,27,.35)",
         lift: "0 2px 4px rgba(14,20,27,.06), 0 28px 60px -28px rgba(14,20,27,.45)",
-      },
-      keyframes: {
-        "stripe-slide": {
-          "0%": { backgroundPosition: "0% 0" },
-          "100%": { backgroundPosition: "200% 0" },
-        },
       },
     },
   },

@@ -3,6 +3,9 @@
 import { motion, useReducedMotion } from "framer-motion";
 import type { ReactNode } from "react";
 
+/** Tokeny z design/motion.md: ease.standard, offset 18 px, dur.standard. */
+export const EASE = [0.22, 1, 0.36, 1] as const;
+
 type RevealProps = {
   children: ReactNode;
   className?: string;
@@ -19,7 +22,7 @@ type RevealProps = {
 export function Reveal({
   children,
   className,
-  y = 20,
+  y = 18,
   delay = 0,
   once = true,
 }: RevealProps) {
@@ -32,9 +35,9 @@ export function Reveal({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once, amount: 0.2 }}
       transition={{
-        duration: reduced ? 0.01 : 0.55,
+        duration: reduced ? 0.01 : 0.65,
         delay: reduced ? 0 : delay,
-        ease: [0.22, 0.61, 0.36, 1],
+        ease: EASE,
       }}
     >
       {children}

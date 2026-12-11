@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+import { buttonVariants } from "@/components/ui/button";
 import { services } from "@/lib/services";
 import { site } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -21,6 +22,7 @@ export function Header() {
   const [servicesOpen, setServicesOpen] = useState(false);
   const servicesRef = useRef<HTMLDivElement>(null);
   const [scrolled, setScrolled] = useState(false);
+  const reduced = useReducedMotion();
 
   useEffect(() => {
     setOpen(false);
@@ -83,7 +85,7 @@ export function Header() {
                 <span className="block font-display text-[1.2rem] font-extrabold tracking-[-0.02em] text-ink">
                   TISOŇ
                 </span>
-                <span className="mt-1 hidden text-[0.66rem] font-semibold uppercase tracking-[0.2em] text-steel min-[420px]:block">
+                <span className="mt-1 hidden text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-steel min-[420px]:block">
                   instalatér · topenář
                 </span>
               </span>
@@ -131,10 +133,10 @@ export function Header() {
                     // Vystředění drží obal, motion.div si transform přepisuje sám.
                     <div className="absolute left-1/2 top-full w-[32rem] -translate-x-1/2 pt-2">
                       <motion.div
-                        initial={{ opacity: 0, y: -6 }}
+                        initial={{ opacity: 0, y: reduced ? 0 : -6 }}
                         animate={{ opacity: 1, y: 0 }}
-                        exit={{ opacity: 0, y: -6 }}
-                        transition={{ duration: 0.18, ease: [0.22, 0.61, 0.36, 1] }}
+                        exit={{ opacity: 0, y: reduced ? 0 : -6, transition: { duration: 0.12, ease: [0.4, 0, 1, 1] } }}
+                        transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
                         className="border border-line bg-paper shadow-lift"
                       >
                         <p className="rule-label border-b border-line px-4 py-2.5">
@@ -189,7 +191,7 @@ export function Header() {
             <div className="flex items-center gap-2">
               <a
                 href={site.phoneHref}
-                className="group flex h-11 items-center gap-2.5 bg-signal px-4 font-display font-semibold text-white transition-colors hover:bg-[#B81126] sm:px-5"
+                className={cn(buttonVariants({ size: "md" }), "gap-2.5 px-4 text-base sm:px-5")}
               >
                 <Phone className="h-4 w-4" strokeWidth={2.4} />
                 <span className="hidden sm:inline">{site.phoneDisplay}</span>
@@ -229,9 +231,13 @@ export function Header() {
                 {services.map((s, i) => (
                   <motion.li
                     key={s.slug}
-                    initial={{ opacity: 0, y: 8 }}
+                    initial={{ opacity: 0, y: reduced ? 0 : 8 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ delay: 0.03 * i + 0.05, duration: 0.28 }}
+                    transition={{
+                      delay: reduced ? 0 : 0.03 * i + 0.05,
+                      duration: reduced ? 0.01 : 0.28,
+                      ease: [0.22, 1, 0.36, 1],
+                    }}
                   >
                     <Link href={`/${s.slug}`} className="flex items-center gap-3 py-3.5">
                       <span

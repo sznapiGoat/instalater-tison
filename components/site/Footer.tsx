@@ -88,7 +88,7 @@ export function Footer() {
         </p>
         <p>Ukázkový web. Ceny a rozsah prací potvrdíme vždy na místě.</p>
       </div>
-      <div className="h-16 lg:hidden" aria-hidden />
+      <div className="h-[calc(3.6rem+env(safe-area-inset-bottom))] lg:hidden" aria-hidden />
     </footer>
   );
 }

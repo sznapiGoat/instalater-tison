@@ -39,11 +39,6 @@ export default function ContactPage() {
       />
 
       <section className="relative overflow-hidden bg-navy-deep text-white">
-        <div className="grid-texture absolute inset-0 opacity-60" aria-hidden />
-        <div
-          className="absolute inset-0 bg-[radial-gradient(90%_80%_at_80%_10%,rgba(210,23,46,.22),transparent_60%)]"
-          aria-hidden
-        />
         <div className="shell relative pb-16 pt-[104px] sm:pb-20 sm:pt-[136px]">
           <Breadcrumbs
             items={[
@@ -54,7 +49,7 @@ export default function ContactPage() {
           <h1 className="display-xl mt-8 max-w-3xl text-white">
             Zavolejte, domluvíme se
           </h1>
-          <p className="mt-6 max-w-2xl text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
+          <p className="mt-6 max-w-[60ch] text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
             Nejrychlejší cesta je telefon. Popište, co se děje, a domluvíme
             termín. Na místě si vyslechneme požadavky, nastíníme postup práce a
             uděláme nezávaznou cenovou nabídku.
@@ -63,9 +58,9 @@ export default function ContactPage() {
           <div className="mt-10 grid gap-px border border-white/15 bg-white/15 sm:grid-cols-2">
             <a
               href={site.phoneHref}
-              className="group flex items-center gap-4 bg-navy-deep p-7 transition-colors hover:bg-[#0d2c50]"
+              className="group flex items-center gap-4 bg-navy-deep p-7 transition-colors hover:bg-navy"
             >
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center bg-signal">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center bg-signal transition-transform duration-150 ease-out motion-safe:group-active:scale-[0.94]">
                 <Phone className="h-5 w-5 text-white" strokeWidth={2.4} />
               </span>
               <span>
@@ -79,9 +74,9 @@ export default function ContactPage() {
             </a>
             <a
               href={site.emailHref}
-              className="group flex items-center gap-4 bg-navy-deep p-7 transition-colors hover:bg-[#0d2c50]"
+              className="group flex items-center gap-4 bg-navy-deep p-7 transition-colors hover:bg-navy"
             >
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center bg-azure">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center bg-azure transition-transform duration-150 ease-out motion-safe:group-active:scale-[0.94]">
                 <Mail className="h-5 w-5 text-navy-deep" strokeWidth={2.4} />
               </span>
               <span className="min-w-0">

@@ -25,11 +25,6 @@ const facts = [
     unit: "metrů",
     label: "Dosah strojního čištění kanalizace od místa, kde stroj nasadíme.",
   },
-  {
-    value: "1",
-    unit: "výjezd",
-    label: "Podíváme se, nastíníme postup a cenovou nabídku uděláme rovnou na místě.",
-  },
 ];
 
 function Counter({ to }: { to: number }) {
@@ -50,7 +45,7 @@ function Counter({ to }: { to: number }) {
 
   useEffect(() => {
     if (!inView || reduced) return;
-    const controls = animate(mv, to, { duration: 1.4, ease: [0.16, 1, 0.3, 1] });
+    const controls = animate(mv, to, { duration: 0.8, ease: [0.22, 1, 0.36, 1] });
     return () => controls.stop();
   }, [inView, mv, to, reduced]);
 
@@ -92,7 +87,7 @@ export function TrustSection() {
               initial={{ scaleX: 0 }}
               whileInView={{ scaleX: 1 }}
               viewport={{ once: true, amount: 0.6 }}
-              transition={{ duration: reduced ? 0.01 : 1.2, ease: [0.4, 0, 0.2, 1] }}
+              transition={{ duration: reduced ? 0.01 : 0.8, ease: [0.22, 1, 0.36, 1] }}
             />
           </div>
         </div>
@@ -102,12 +97,12 @@ export function TrustSection() {
             Firma s dvacetiletou tradicí
           </h2>
           <p className="lede mt-5 max-w-xl">
-            Za dvacet let práce v {site.cityLocative} a širokém okolí prošly rukama
+            Za víc než dvacet let práce v {site.cityLocative} a širokém okolí prošly rukama
             Miroslava Tisoně novostavby i staré domy, kde se rozvody hledaly
             podle sluchu. Vzdálenější zakázky bereme po domluvě.
           </p>
 
-          <dl className="mt-10 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-3">
+          <dl className="mt-10 grid gap-px overflow-hidden border border-line bg-line sm:grid-cols-2">
             {facts.map((f, i) => (
               <motion.div
                 key={f.unit}
@@ -115,7 +110,7 @@ export function TrustSection() {
                 initial={{ opacity: 0, y: reduced ? 0 : 14 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.4 }}
-                transition={{ duration: reduced ? 0.01 : 0.5, delay: reduced ? 0 : i * 0.1 }}
+                transition={{ duration: reduced ? 0.01 : 0.5, delay: reduced ? 0 : i * 0.08 }}
               >
                 <dt className="font-display text-3xl font-extrabold text-ink">
                   {f.value}

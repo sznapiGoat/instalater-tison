@@ -58,6 +58,8 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   themeColor: "#0A2340",
   colorScheme: "light",
+  // Bez toho by env(safe-area-inset-*) bylo na iPhonu vždy 0.
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

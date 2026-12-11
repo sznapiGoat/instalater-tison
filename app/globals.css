@@ -47,8 +47,21 @@
     text-wrap: balance;
   }
 
+  /* Žádné osamocené slovo na posledním řádku odstavce. */
+  p,
+  li,
+  figcaption {
+    text-wrap: pretty;
+  }
+
+  /* Na tmavých plochách by navy obrys zmizel (1.4:1), tam je bílý. */
+  .bg-navy-deep,
+  .bg-ink {
+    --focus: #fff;
+  }
+
   :focus-visible {
-    outline: 2px solid #103a66;
+    outline: 2px solid var(--focus, #103a66);
     outline-offset: 3px;
     border-radius: 2px;
   }
@@ -91,16 +104,5 @@
   .rule-label {
     @apply font-display text-[0.72rem] font-bold uppercase tracking-[0.18em] text-steel;
     font-variation-settings: "wdth" 100;
-  }
-
-  /* Jemná rastrová textura pro tmavé bloky. */
-  .grid-texture {
-    background-image: linear-gradient(
-        rgba(255, 255, 255, 0.045) 1px,
-        transparent 1px
-      ),
-      linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
-    background-size: 44px 44px;
-    background-position: center;
   }
 }

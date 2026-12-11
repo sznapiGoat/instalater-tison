@@ -1,15 +1,18 @@
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Phone } from "lucide-react";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { CTASection } from "@/components/site/CTASection";
+import { PhoneCTA } from "@/components/site/PhoneCTA";
 import { Reveal } from "@/components/site/Reveal";
 import { ServiceHeaderIcon } from "@/components/site/ServiceHeaderIcon";
 import { PhotoGrid } from "@/components/site/PhotoGrid";
 import { VanDetail } from "@/components/site/VanDetail";
+import { buttonVariants } from "@/components/ui/button";
 import { getPhotos } from "@/lib/photos";
 import { getService, type Service } from "@/lib/services";
 import { site } from "@/lib/site";
+import { cn } from "@/lib/utils";
 
 export function ServicePageTemplate({ service }: { service: Service }) {
   const gallery = getPhotos(service.gallery);
@@ -20,14 +23,6 @@ export function ServicePageTemplate({ service }: { service: Service }) {
   return (
     <>
       <section className="relative overflow-hidden bg-navy-deep text-white">
-        <div className="grid-texture absolute inset-0 opacity-60" aria-hidden />
-        <div
-          className="absolute inset-0"
-          style={{
-            background: `radial-gradient(85% 75% at 78% 12%, ${service.accentOnDark}33, transparent 62%)`,
-          }}
-          aria-hidden
-        />
         <div className="shell relative pb-16 pt-[104px] sm:pb-20 sm:pt-[136px]">
           <Breadcrumbs
             items={[
@@ -41,21 +36,15 @@ export function ServicePageTemplate({ service }: { service: Service }) {
           </div>
 
           <h1 className="display-xl mt-7 max-w-3xl text-white">{service.h1}</h1>
-          <p className="mt-6 max-w-2xl text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
+          <p className="mt-6 max-w-[60ch] text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
             {service.intro}
           </p>
 
           <div className="mt-9 flex flex-wrap items-center gap-3">
-            <a
-              href={site.phoneHref}
-              className="inline-flex h-[3.25rem] items-center gap-2.5 bg-signal px-7 font-display font-semibold text-white transition-colors hover:bg-[#B81126]"
-            >
-              <Phone className="h-[1.05rem] w-[1.05rem]" strokeWidth={2.4} />
-              {site.phoneDisplay}
-            </a>
+            <PhoneCTA />
             <Link
               href="/kontakt"
-              className="inline-flex h-[3.25rem] items-center gap-2 border border-white/25 bg-white/5 px-6 font-display font-semibold text-white transition-colors hover:border-white/60 hover:bg-white/10"
+              className={cn(buttonVariants({ variant: "ghostLight", size: "lg" }), "px-6")}
             >
               Kontakt
             </Link>

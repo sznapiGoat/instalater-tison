@@ -64,11 +64,6 @@ export default function AboutPage() {
       />
 
       <section className="relative overflow-hidden bg-navy-deep text-white">
-        <div className="grid-texture absolute inset-0 opacity-60" aria-hidden />
-        <div
-          className="absolute inset-0 bg-[radial-gradient(90%_80%_at_20%_10%,rgba(46,155,214,.22),transparent_60%)]"
-          aria-hidden
-        />
         <div className="shell relative pb-16 pt-[104px] sm:pb-20 sm:pt-[136px]">
           <Breadcrumbs
             items={[
@@ -77,10 +72,10 @@ export default function AboutPage() {
             ]}
           />
           <h1 className="display-xl mt-8 max-w-3xl text-white">
-            Dvacet let pod jedním jménem
+            Přes dvacet let pod jedním jménem
           </h1>
-          <p className="mt-6 max-w-2xl text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
-            Firma s dvacetiletou tradicí. Za volantem, s klíčem i s kamerou je
+          <p className="mt-6 max-w-[60ch] text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
+            Za volantem, s klíčem i s kamerou je
             Miroslav Tisoň. Děláme vodu, topení, plyn a kanalizaci v{" "}
             {site.cityLocative} a širokém okolí, vzdálenější zakázky po domluvě.
           </p>

@@ -19,11 +19,12 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };
 
+// První je velká (PhotoGrid feature), proto fotka na šířku s originálem 1350 px.
 const showcase = [
+  { ...photos.koupelnaHotova, accent: "#1E7FC2" },
   { ...photos.plynomery, accent: "#D2172E" },
   { ...photos.rozdelovacPodlahovka, accent: "#E2621B" },
   { ...photos.krbovaKamna, accent: "#E2621B" },
-  { ...photos.koupelnaHotova, accent: "#1E7FC2" },
   { ...photos.pripojkaVykop, accent: "#103A66" },
   { ...photos.kgVeVykopu, accent: "#103A66" },
 ];
@@ -52,11 +53,13 @@ export default function HomePage() {
             </Reveal>
           </div>
 
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {services.map((s, i) => (
-              <ServiceCard key={s.slug} service={s} index={i} />
-            ))}
-          </div>
+          <Reveal className="mt-12">
+            <div className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+              {services.map((s) => (
+                <ServiceCard key={s.slug} service={s} />
+              ))}
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -76,7 +79,7 @@ export default function HomePage() {
             </Reveal>
           </div>
 
-          <PhotoGrid items={showcase} accent="#103A66" className="mt-12" />
+          <PhotoGrid items={showcase} accent="#103A66" feature className="mt-12" />
         </div>
       </section>
 
