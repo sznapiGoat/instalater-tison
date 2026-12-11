@@ -26,7 +26,7 @@ export default function NotFound() {
         <h1 className="display-lg mt-4 max-w-2xl text-white">
           Tahle trasa nikam nevede
         </h1>
-        <p className="mt-5 max-w-xl text-[1.0625rem] leading-relaxed text-white/70">
+        <p className="mt-5 max-w-xl text-base leading-relaxed text-white/70">
           Stránku, kterou hledáte, jsme nenašli. Zkuste některou ze služeb níž,
           nebo rovnou zavolejte.
         </p>
@@ -47,7 +47,7 @@ export default function NotFound() {
             <li key={s.slug}>
               <Link
                 href={`/${s.slug}`}
-                className="flex items-center gap-2 border border-white/20 px-3.5 py-2 text-[0.9rem] text-white/80 transition-colors hover:border-white/60 hover:text-white"
+                className="flex items-center gap-2 border border-white/20 px-3.5 py-2 text-base text-white/80 transition-colors hover:border-white/60 hover:text-white"
               >
                 <span aria-hidden className="h-4 w-1" style={{ background: s.accent }} />
                 {s.name}

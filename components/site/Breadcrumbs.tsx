@@ -8,7 +8,7 @@ export function Breadcrumbs({ items, tone = "dark" }: { items: Crumb[]; tone?: "
   const current = tone === "dark" ? "text-white" : "text-ink";
 
   return (
-    <nav aria-label="Drobečková navigace" className={`text-[0.82rem] ${muted}`}>
+    <nav aria-label="Drobečková navigace" className={`text-sm ${muted}`}>
       <ol className="flex flex-wrap items-center gap-1.5">
         {items.map((c, i) => {
           const last = i === items.length - 1;

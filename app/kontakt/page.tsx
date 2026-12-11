@@ -12,11 +12,11 @@ import { areaServed, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: `Kontakt a telefon ${site.phoneDisplay} | ${site.name}` },
   description:
-    "Kontakt na instalatéra a topenáře Miroslava Tisoně z Hrušovan nad Jevišovkou. Telefon 723 304 631, e-mail Miroslavtison@seznam.cz. Cenová nabídka na místě zdarma.",
+    "Kontakt na instalatéra a topenáře Miroslava Tisoně z Hrušovan nad Jevišovkou. Telefon 723 304 631, e-mail Miroslavtison@seznam.cz. Cenová nabídka na místě zdarma.",
   alternates: { canonical: "/kontakt" },
   openGraph: {
     title: `Kontakt | ${site.name}`,
-    description: `Telefon ${site.phone}, ${site.city} a široké okolí.`,
+    description: `Telefon ${site.phone}, ${site.city} a široké okolí.`,
     url: "/kontakt",
     type: "website",
     images: ["/img/van.jpg"],
@@ -49,10 +49,10 @@ export default function ContactPage() {
           <h1 className="display-xl mt-8 max-w-3xl text-white">
             Zavolejte, domluvíme se
           </h1>
-          <p className="mt-6 max-w-[60ch] text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
-            Nejrychlejší cesta je telefon. Popište, co se děje, a domluvíme
-            termín. Na místě si vyslechneme požadavky, nastíníme postup práce a
-            uděláme nezávaznou cenovou nabídku.
+          <p className="mt-6 max-w-[60ch] text-base leading-relaxed text-white/70 sm:text-lg">
+            Nejrychlejší cesta je telefon. Popište, co se děje, a domluvíme
+            termín. Na místě si vyslechneme požadavky, nastíníme postup práce
+            a uděláme nezávaznou cenovou nabídku.
           </p>
 
           <div className="mt-10 grid gap-px border border-white/15 bg-white/15 sm:grid-cols-2">
@@ -64,7 +64,7 @@ export default function ContactPage() {
                 <Phone className="h-5 w-5 text-white" strokeWidth={2.4} />
               </span>
               <span>
-                <span className="block text-[0.8rem] uppercase tracking-[0.16em] text-white/50">
+                <span className="block text-sm text-white/60">
                   Telefon
                 </span>
                 <span className="mt-1 block font-display text-xl font-bold text-white sm:text-2xl">
@@ -80,7 +80,7 @@ export default function ContactPage() {
                 <Mail className="h-5 w-5 text-navy-deep" strokeWidth={2.4} />
               </span>
               <span className="min-w-0">
-                <span className="block text-[0.8rem] uppercase tracking-[0.16em] text-white/50">
+                <span className="block text-sm text-white/60">
                   E-mail
                 </span>
                 <span className="mt-1 block break-all font-display text-lg font-bold text-white">
@@ -97,7 +97,7 @@ export default function ContactPage() {
         <div className="shell grid gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <h2 id="udaje" className="display-lg">
-              Fakturační a kontaktní údaje
+              Fakturační a kontaktní údaje
             </h2>
             <address className="mt-8 space-y-6 not-italic">
               <div>
@@ -105,11 +105,11 @@ export default function ContactPage() {
                 <p className="mt-1.5 font-display text-lg font-bold text-ink">
                   {site.legalName}
                 </p>
-                <p className="text-[0.95rem] text-steel">{site.name}</p>
+                <p className="text-base text-steel">{site.name}</p>
               </div>
               <div>
                 <p className="rule-label">Sídlo</p>
-                <p className="mt-1.5 text-[0.98rem] leading-relaxed text-graphite">
+                <p className="mt-1.5 text-base leading-relaxed text-graphite">
                   {site.street}
                   <br />
                   {site.postalCode} {site.city}
@@ -118,7 +118,7 @@ export default function ContactPage() {
                   href={mapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="mt-2 inline-flex items-center gap-1.5 text-[0.9rem] font-semibold text-navy underline-offset-4 hover:underline"
+                  className="mt-2 inline-flex items-center gap-1.5 text-base font-semibold text-navy underline-offset-4 hover:underline"
                 >
                   <MapPin className="h-4 w-4" />
                   Zobrazit na mapě
@@ -127,7 +127,7 @@ export default function ContactPage() {
               </div>
               <div>
                 <p className="rule-label">IČO</p>
-                <p className="mt-1.5 text-[0.98rem] text-graphite">{site.ico}</p>
+                <p className="mt-1.5 text-base text-graphite">{site.ico}</p>
               </div>
             </address>
           </div>
@@ -135,15 +135,15 @@ export default function ContactPage() {
           <div className="lg:col-span-7">
             <Reveal>
               <h2 className="display-md">Kam jezdíme</h2>
-              <p className="mt-4 text-[0.98rem] leading-relaxed text-steel">
-                Základna je v {site.cityLocative}. Běžně pracujeme v širokém okolí,
+              <p className="mt-4 text-base leading-relaxed text-steel">
+                Základna je v {site.cityLocative}. Běžně pracujeme v širokém okolí,
                 vzdálenější zakázky bereme po domluvě.
               </p>
               <ul className="mt-6 flex flex-wrap gap-2">
                 {areaServed.map((a) => (
                   <li
                     key={a}
-                    className="border border-line bg-mist px-3 py-1.5 text-[0.85rem] text-graphite"
+                    className="border border-line bg-mist px-3 py-1.5 text-sm text-graphite"
                   >
                     {a}
                   </li>

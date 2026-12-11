@@ -25,16 +25,17 @@ export function Hero() {
       <div className="shell relative grid gap-10 pb-0 pt-[112px] md:grid-cols-12 md:items-end md:gap-8 md:pb-0 md:pt-[152px]">
         <div className="md:col-span-6 md:pb-20">
           <motion.h1 className="display-xl text-white" {...enter(0)}>
-            Instalatér a topenář v Hrušovanech nad Jevišovkou
+            <span className="block">Instalatér a topenář</span>
+            <span className="block">v Hrušovanech nad Jevišovkou</span>
           </motion.h1>
 
           <motion.p
-            className="mt-6 max-w-lg text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg"
+            className="mt-6 max-w-lg text-base leading-relaxed text-white/70 sm:text-lg"
             {...enter(1)}
           >
-            Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní
-            čištění odpadů. Firma s dvacetiletou tradicí. Přijedeme, vyslechneme
-            si, co potřebujete, a nezávaznou cenovou nabídku uděláme na místě.
+            Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní
+            čištění odpadů. Přijedeme, vyslechneme
+            si, co potřebujete, a nezávaznou cenovou nabídku uděláme na místě.
           </motion.p>
 
           <motion.div className="mt-8 flex flex-wrap items-center gap-3" {...enter(2)}>
@@ -53,7 +54,7 @@ export function Hero() {
           <div className="relative -mx-5 h-[62vw] max-h-[560px] min-h-[260px] overflow-hidden sm:-mx-8 md:mx-0 md:h-[600px] lg:h-[640px] md:w-[calc(100%_+_max(0px,(100vw_-_76rem)/2)_+_2rem)]">
             <Image
               src="/img/van.jpg"
-              alt="Bílá dodávka Miroslava Tisoně s polepem VODA, TOPENÍ, PLYN, nápisem čištění kanalizací - inspekce kamerou a telefonem 723 304 631, zaparkovaná u sportovního hřiště v Hrušovanech nad Jevišovkou"
+              alt="Bílá dodávka Miroslava Tisoně s polepem VODA, TOPENÍ, PLYN, nápisem čištění kanalizací - inspekce kamerou a telefonem 723 304 631, zaparkovaná u sportovního hřiště v Hrušovanech nad Jevišovkou"
               fill
               priority
               sizes="(max-width: 767px) 100vw, 52vw"

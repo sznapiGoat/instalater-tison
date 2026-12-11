@@ -21,11 +21,11 @@ const archivo = Archivo({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `Instalatér a topenář ${site.city} | ${site.name}`,
+    default: `Instalatér a topenář ${site.city} | ${site.name}`,
     template: `%s | ${site.name}`,
   },
   description:
-    "Instalatér a topenář v Hrušovanech nad Jevišovkou a širokém okolí. Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní čištění odpadů. Firma s dvacetiletou tradicí.",
+    "Instalatér a topenář v Hrušovanech nad Jevišovkou a širokém okolí. Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní čištění odpadů. Firma s dvacetiletou tradicí.",
   applicationName: site.name,
   authors: [{ name: site.legalName }],
   creator: site.legalName,
@@ -35,15 +35,15 @@ export const metadata: Metadata = {
     locale: "cs_CZ",
     siteName: site.name,
     url: site.url,
-    title: `Instalatér a topenář ${site.city} | ${site.name}`,
+    title: `Instalatér a topenář ${site.city} | ${site.name}`,
     description:
-      "Voda, topení, plyn, kanalizace, inspekce kamerou a čištění odpadů v Hrušovanech nad Jevišovkou a okolí. Dvacet let praxe.",
+      "Voda, topení, plyn, kanalizace, inspekce kamerou a čištění odpadů v Hrušovanech nad Jevišovkou a okolí. Dvacet let praxe.",
     images: [
       {
         url: "/img/van.jpg",
         width: 1253,
         height: 1112,
-        alt: "Dodávka s polepem VODA TOPENÍ PLYN a kontaktem na Miroslava Tisoně",
+        alt: "Dodávka s polepem VODA TOPENÍ PLYN a kontaktem na Miroslava Tisoně",
       },
     ],
   },

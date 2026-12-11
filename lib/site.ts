@@ -2,7 +2,7 @@ export const site = {
   name: "Tisoň Instalatér-Topenář",
   legalName: "Miroslav Tisoň",
   shortName: "Tisoň",
-  tagline: "Voda, topení, plyn a kanalizace",
+  tagline: "Voda, topení, plyn a kanalizace",
   phone: "+420 723 304 631",
   phoneHref: "tel:+420723304631",
   phoneDisplay: "723 304 631",

@@ -5,11 +5,11 @@ import { motion, useReducedMotion } from "framer-motion";
 const steps = [
   {
     title: "Vyslechneme si požadavky",
-    body: "Zavoláte a popíšete, co se děje. Přijedeme se podívat na místo a nastíníme postup práce, aby bylo jasné, co se bude dít a v jakém pořadí.",
+    body: "Zavoláte a popíšete, co se děje. Přijedeme se podívat na místo a nastíníme postup práce, aby bylo jasné, co se bude dít a v jakém pořadí.",
   },
   {
     title: "Nabídneme několik variant",
-    body: "Většinou vede k cíli víc cest. Ukážeme vám je i s tím, čím se od sebe liší, abyste se mohli rozhodnout podle rozsahu i podle peněz.",
+    body: "Většinou vede k cíli víc cest. Ukážeme vám je i s tím, čím se od sebe liší, abyste se mohli rozhodnout podle rozsahu i podle peněz.",
   },
   {
     title: "Cenová nabídka na místě",
@@ -28,7 +28,7 @@ export function ProcessSteps() {
             Od zavolání po cenovou nabídku
           </h2>
           <p className="lede mt-5">
-            Nemusíte hned vědět, co s tím. Stačí zavolat. Zbytek je náš postup,
+            Nemusíte hned vědět, co s tím. Stačí zavolat. Zbytek je náš postup,
             který se za dvacet let osvědčil.
           </p>
         </div>
@@ -67,12 +67,12 @@ export function ProcessSteps() {
             >
               <span
                 aria-hidden
-                className="absolute left-0 top-0 flex h-7 w-7 items-center justify-center rounded-full bg-navy font-display text-[0.8rem] font-bold text-white md:top-0"
+                className="absolute left-0 top-0 flex h-7 w-7 items-center justify-center rounded-full bg-navy font-display text-sm font-bold text-white md:top-0"
               >
                 {i + 1}
               </span>
               <h3 className="display-md">{s.title}</h3>
-              <p className="mt-3 max-w-md text-[0.98rem] leading-relaxed text-steel">
+              <p className="mt-3 max-w-md text-base leading-relaxed text-steel">
                 {s.body}
               </p>
             </motion.li>

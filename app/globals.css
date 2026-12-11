@@ -42,8 +42,8 @@
   h3,
   h4 {
     @apply font-display text-ink;
-    font-variation-settings: "wdth" 112;
-    letter-spacing: -0.02em;
+    font-variation-settings: "wdth" 104;
+    letter-spacing: -0.015em;
     text-wrap: balance;
   }
 
@@ -78,16 +78,16 @@
   }
 
   .display-xl {
-    @apply font-display font-extrabold leading-[0.98];
-    font-size: clamp(2.2rem, 4.9vw, 3.7rem);
-    font-variation-settings: "wdth" 108;
-    letter-spacing: -0.03em;
+    @apply font-display font-extrabold leading-[1.02];
+    font-size: clamp(2.25rem, 4.6vw, 3.5rem);
+    font-variation-settings: "wdth" 104;
+    letter-spacing: -0.022em;
   }
 
   .display-lg {
     @apply font-display font-extrabold leading-[1.02];
-    font-size: clamp(1.95rem, 4.2vw, 3.1rem);
-    letter-spacing: -0.028em;
+    font-size: clamp(2rem, 4vw, 3rem);
+    letter-spacing: -0.02em;
   }
 
   .display-md {
@@ -97,12 +97,12 @@
   }
 
   .lede {
-    @apply text-[1.0625rem] leading-[1.65] text-steel sm:text-lg;
+    @apply text-base leading-[1.65] text-steel sm:text-lg;
     text-wrap: pretty;
   }
 
+  /* Malý popisek nad údajem. Záměrně bez verzálek a prostrkání. */
   .rule-label {
-    @apply font-display text-[0.72rem] font-bold uppercase tracking-[0.18em] text-steel;
-    font-variation-settings: "wdth" 100;
+    @apply font-display text-sm font-semibold text-steel;
   }
 }

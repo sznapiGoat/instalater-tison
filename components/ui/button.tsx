@@ -22,7 +22,7 @@ const buttonVariants = cva(
         link: "text-navy underline-offset-4 hover:underline p-0 h-auto",
       },
       size: {
-        md: "h-11 px-5 text-[0.95rem]",
+        md: "h-11 px-5 text-base",
         lg: "h-[3.25rem] px-7 text-base",
         icon: "h-11 w-11",
       },

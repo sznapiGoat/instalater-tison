@@ -9,7 +9,8 @@ import { cn } from "@/lib/utils";
  * 390 px. Všechny mají stejný poměr 4:3, výřez řídí object-position u fotky.
  *
  * `feature`: první fotka na desktopu přes dva sloupce a dva řádky. Jen pro
- * fotku na šířku s originálem aspoň 1300 px, jinak by se rozmazala.
+ * fotku, jejíž originál v photo-src má aspoň 800 px na šířku. Rozměry w/h
+ * v lib/photos.ts jsou po zvětšení a o skutečné ostrosti nic neříkají.
  */
 export function PhotoGrid({
   items,
@@ -58,7 +59,7 @@ export function PhotoGrid({
                   style={{ objectPosition: p.pos ?? "center" }}
                 />
               </div>
-              <figcaption className="mt-2.5 flex gap-2.5 text-[0.85rem] leading-snug text-steel">
+              <figcaption className="mt-2.5 flex gap-2.5 text-sm leading-snug text-steel">
                 <span
                   aria-hidden
                   className="mt-[0.55rem] h-[2px] w-5 shrink-0"

@@ -36,7 +36,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
           </div>
 
           <h1 className="display-xl mt-7 max-w-3xl text-white">{service.h1}</h1>
-          <p className="mt-6 max-w-[60ch] text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">
+          <p className="mt-6 max-w-[60ch] text-base leading-relaxed text-white/70 sm:text-lg">
             {service.intro}
           </p>
 
@@ -71,7 +71,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
                     style={{ background: service.accent }}
                   />
                   <h3 className="display-md mt-5">{item.name}</h3>
-                  <p className="mt-3 text-[0.98rem] leading-relaxed text-steel">{item.desc}</p>
+                  <p className="mt-3 text-base leading-relaxed text-steel">{item.desc}</p>
                 </Reveal>
               </li>
             ))}
@@ -111,7 +111,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
           </div>
           <div className="lg:col-span-7">
             <p
-              className="border-l-[3px] pl-6 text-[1.0625rem] leading-[1.7] text-graphite sm:text-lg"
+              className="border-l-[3px] pl-6 text-base leading-[1.7] text-graphite sm:text-lg"
               style={{ borderColor: service.accent }}
             >
               {service.whenToCall}
@@ -131,7 +131,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
         <div className="shell">
           <Reveal>
             <h2 id="souvisi" className="display-lg">
-              Souvisí s tím
+              Souvisí s tím
             </h2>
           </Reveal>
           <div className="mt-10 grid gap-px border border-line bg-line sm:grid-cols-2">
@@ -147,7 +147,7 @@ export function ServicePageTemplate({ service }: { service: Service }) {
                     {r.name}
                     <ArrowUpRight className="h-5 w-5 text-steel transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </h3>
-                  <p className="mt-3 text-[0.98rem] leading-relaxed text-steel">{r.teaser}</p>
+                  <p className="mt-3 text-base leading-relaxed text-steel">{r.teaser}</p>
                 </Link>
               </Reveal>
             ))}
@@ -156,8 +156,8 @@ export function ServicePageTemplate({ service }: { service: Service }) {
       </section>
 
       <CTASection
-        title={`${service.name} v ${site.cityLocative} a okolí`}
-        body="Popište nám telefonicky, co potřebujete. Přijedeme se podívat, nastíníme postup a nezávaznou cenovou nabídku uděláme na místě."
+        title={`${service.name} v ${site.cityLocative} a okolí`}
+        body="Popište nám telefonicky, co potřebujete. Přijedeme se podívat, nastíníme postup a nezávaznou cenovou nabídku uděláme na místě."
       />
     </>
   );

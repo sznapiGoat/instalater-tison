@@ -18,7 +18,7 @@ const facts = [
   {
     value: "6",
     unit: "oborů",
-    label: "Voda, topení, plyn, kanalizace, inspekce kamerou a čištění odpadů pod jednou firmou.",
+    label: "Voda, topení, plyn, kanalizace, inspekce kamerou a čištění odpadů pod jednou firmou.",
   },
   {
     value: "22",
@@ -94,11 +94,11 @@ export function TrustSection() {
 
         <div className="lg:col-span-7">
           <h2 id="tradice" className="display-lg">
-            Firma s dvacetiletou tradicí
+            Řemeslo od roku {site.since}
           </h2>
           <p className="lede mt-5 max-w-xl">
-            Za víc než dvacet let práce v {site.cityLocative} a širokém okolí prošly rukama
-            Miroslava Tisoně novostavby i staré domy, kde se rozvody hledaly
+            Za víc než dvacet let práce v {site.cityLocative} a širokém okolí prošly rukama
+            Miroslava Tisoně novostavby i staré domy, kde se rozvody hledaly
             podle sluchu. Vzdálenější zakázky bereme po domluvě.
           </p>
 
@@ -114,11 +114,11 @@ export function TrustSection() {
               >
                 <dt className="font-display text-3xl font-extrabold text-ink">
                   {f.value}
-                  <span className="ml-1.5 align-middle text-sm font-semibold uppercase tracking-wide text-steel">
+                  <span className="ml-1.5 text-lg font-semibold text-steel">
                     {f.unit}
                   </span>
                 </dt>
-                <dd className="mt-2 text-[0.9rem] leading-relaxed text-steel">{f.label}</dd>
+                <dd className="mt-2 text-base leading-relaxed text-steel">{f.label}</dd>
               </motion.div>
             ))}
           </dl>

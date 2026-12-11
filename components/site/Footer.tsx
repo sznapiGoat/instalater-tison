@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 
+import { LogoFull } from "@/components/site/Logo";
 import { services } from "@/lib/services";
 import { areaServed, site } from "@/lib/site";
 
@@ -9,21 +9,15 @@ export function Footer() {
     <footer className="bg-ink text-white/70">
       <div className="shell grid gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <Image
-            src="/img/logo.jpg"
-            alt=""
-            width={430}
-            height={255}
-            className="h-12 w-auto bg-white p-1"
-          />
+          <LogoFull className="w-52" />
           <p className="mt-5 text-sm leading-relaxed">
-            {site.legalName}, instalatér a topenář. Firma s dvacetiletou tradicí
-            v {site.cityLocative} a širokém okolí. Vzdálené zakázky po domluvě.
+            {site.legalName}, instalatér a topenář. Od roku {site.since}{" "}
+            v {site.cityLocative} a širokém okolí. Vzdálené zakázky po domluvě.
           </p>
         </div>
 
         <nav aria-labelledby="footer-sluzby">
-          <h2 id="footer-sluzby" className="font-display text-sm font-bold uppercase tracking-[0.16em] text-white">
+          <h2 id="footer-sluzby" className="font-display text-base font-semibold text-white">
             Služby
           </h2>
           <ul className="mt-4 space-y-2 text-sm">
@@ -38,7 +32,7 @@ export function Footer() {
         </nav>
 
         <div>
-          <h2 className="font-display text-sm font-bold uppercase tracking-[0.16em] text-white">
+          <h2 className="font-display text-base font-semibold text-white">
             Kontakt
           </h2>
           <ul className="mt-4 space-y-2 text-sm">
@@ -62,14 +56,14 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className="font-display text-sm font-bold uppercase tracking-[0.16em] text-white">
+          <h2 className="font-display text-base font-semibold text-white">
             Kde pracujeme
           </h2>
           <p className="mt-4 text-sm leading-relaxed">{areaServed.join(", ")} a další obce v okolí.</p>
           <ul className="mt-5 space-y-2 text-sm">
             <li>
               <Link href="/o-nas" className="transition-colors hover:text-white">
-                O nás
+                O nás
               </Link>
             </li>
             <li>

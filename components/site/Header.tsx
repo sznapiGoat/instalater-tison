@@ -6,6 +6,7 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ChevronDown, Menu, Phone, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
+import { LogoMark } from "@/components/site/Logo";
 import { buttonVariants } from "@/components/ui/button";
 import { services } from "@/lib/services";
 import { site } from "@/lib/site";
@@ -73,21 +74,11 @@ export function Header() {
         <div className={cn("bg-paper/90 backdrop-blur-md transition-colors", !scrolled && "bg-paper")}>
           <div className="shell flex h-[72px] items-center justify-between gap-4">
             <Link href="/" className="flex items-center gap-3">
-              <span
-                aria-hidden
-                className="flex h-10 w-10 flex-col justify-center gap-[3px] bg-navy-deep px-2"
-              >
-                <span className="h-[3px] w-full bg-azure" />
-                <span className="h-[3px] w-full bg-signal" />
-                <span className="h-[3px] w-full bg-[#1E7FC2]" />
-              </span>
-              <span className="leading-none">
-                <span className="block font-display text-[1.2rem] font-extrabold tracking-[-0.02em] text-ink">
-                  TISOŇ
-                </span>
-                <span className="mt-1 hidden text-[0.75rem] font-semibold uppercase tracking-[0.14em] text-steel min-[420px]:block">
-                  instalatér · topenář
-                </span>
+              <LogoMark className="h-12" />
+              <span className="hidden border-l border-line pl-3 font-display text-sm font-semibold leading-tight text-graphite min-[400px]:block">
+                Instalatér
+                <br />
+                topenář
               </span>
               <span className="sr-only">Tisoň Instalatér-Topenář, domů</span>
             </Link>
@@ -108,14 +99,14 @@ export function Header() {
                   onClick={() => setServicesOpen(true)}
                   onFocus={() => setServicesOpen(true)}
                   className={cn(
-                    "flex h-10 items-center gap-1.5 rounded-sm px-3 text-[0.95rem] font-medium text-graphite transition-colors hover:text-navy",
+                    "flex h-10 items-center gap-1.5 rounded-sm px-3 text-base font-medium text-graphite transition-colors hover:text-navy",
                     (isService || servicesOpen) && "text-navy"
                   )}
                 >
                   Služby
                   <span
                     aria-hidden
-                    className="flex h-5 min-w-5 items-center justify-center rounded-full bg-mist px-1 font-display text-[0.7rem] font-bold text-navy"
+                    className="flex h-5 min-w-5 items-center justify-center rounded-full bg-mist px-1 font-display text-xs font-bold text-navy"
                   >
                     {services.length}
                   </span>
@@ -158,10 +149,10 @@ export function Header() {
                                 style={{ background: s.accent }}
                               />
                               <span>
-                                <span className="block font-display text-[0.95rem] font-semibold text-ink">
+                                <span className="block font-display text-base font-semibold text-ink">
                                   {s.name}
                                 </span>
-                                <span className="block text-[0.8rem] leading-snug text-steel">
+                                <span className="block text-sm leading-snug text-steel">
                                   {s.teaser}
                                 </span>
                               </span>
@@ -179,7 +170,7 @@ export function Header() {
                   key={l.href}
                   href={l.href}
                   className={cn(
-                    "flex h-10 items-center rounded-sm px-3 text-[0.95rem] font-medium text-graphite transition-colors hover:text-navy",
+                    "flex h-10 items-center rounded-sm px-3 text-base font-medium text-graphite transition-colors hover:text-navy",
                     pathname === l.href && "text-navy"
                   )}
                 >
@@ -226,7 +217,7 @@ export function Header() {
             className="fixed inset-0 top-[75px] z-40 overflow-y-auto bg-paper lg:hidden"
           >
             <nav aria-label="Mobilní" className="shell py-6">
-              <p className="rule-label mb-3">Služby, šest samostatných stránek</p>
+              <p className="rule-label mb-3">Služby</p>
               <ul className="mb-8 divide-y divide-line border-y border-line">
                 {services.map((s, i) => (
                   <motion.li

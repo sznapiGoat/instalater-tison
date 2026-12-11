@@ -13,18 +13,19 @@ import { services } from "@/lib/services";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `Instalatér a topenář ${site.city} | ${site.name}`,
+  title: `Instalatér a topenář ${site.city} | ${site.name}`,
   description:
-    "Instalatér a topenář v Hrušovanech nad Jevišovkou a širokém okolí. Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní čištění odpadů do 22 metrů. Firma s dvacetiletou tradicí.",
+    "Instalatér a topenář v Hrušovanech nad Jevišovkou a širokém okolí. Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní čištění odpadů do 22 metrů. Firma s dvacetiletou tradicí.",
   alternates: { canonical: "/" },
 };
 
-// První je velká (PhotoGrid feature), proto fotka na šířku s originálem 1350 px.
+// První je velká (PhotoGrid feature). Jen kamna a kotelna mají skutečné
+// rozlišení (863 px v photo-src), ostatní originály mají 400–450 px.
 const showcase = [
-  { ...photos.koupelnaHotova, accent: "#1E7FC2" },
+  { ...photos.krbovaKamna, accent: "#E2621B" },
   { ...photos.plynomery, accent: "#D2172E" },
   { ...photos.rozdelovacPodlahovka, accent: "#E2621B" },
-  { ...photos.krbovaKamna, accent: "#E2621B" },
+  { ...photos.koupelnaHotova, accent: "#1E7FC2" },
   { ...photos.pripojkaVykop, accent: "#103A66" },
   { ...photos.kgVeVykopu, accent: "#103A66" },
 ];
@@ -42,12 +43,12 @@ export default function HomePage() {
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <Reveal className="max-w-2xl">
               <h2 id="sluzby-nadpis" className="display-lg">
-                Šest oborů, jedna dodávka a jeden člověk, kterému voláte
+                Šest oborů od jednoho řemeslníka
               </h2>
             </Reveal>
             <Reveal delay={0.08} className="max-w-md">
               <p className="lede">
-                Voda, topení a plyn se v domě potkávají. Když je dělá jeden
+                Voda, topení a plyn se v domě potkávají. Když je dělá jeden
                 řemeslník, nemusíte řešit, kdo za co může.
               </p>
             </Reveal>
@@ -68,13 +69,12 @@ export default function HomePage() {
           <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
             <Reveal className="max-w-2xl">
               <h2 id="realizace" className="display-lg">
-                Z vlastních zakázek
+                Z vlastních zakázek
               </h2>
             </Reveal>
             <Reveal delay={0.08} className="max-w-md">
               <p className="lede">
-                Fotky z hotových i rozpracovaných zakázek. Žádné katalogové
-                obrázky, jen to, co jsme sami udělali.
+                Hotové i rozpracované zakázky tak, jak vypadaly na místě.
               </p>
             </Reveal>
           </div>

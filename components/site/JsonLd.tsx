@@ -19,7 +19,7 @@ export const localBusinessSchema = {
   name: site.name,
   legalName: site.legalName,
   description:
-    "Instalatér a topenář v Hrušovanech nad Jevišovkou. Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní čištění odpadů. Firma s dvacetiletou tradicí.",
+    "Instalatér a topenář v Hrušovanech nad Jevišovkou. Voda, topení, plyn, kanalizace, inspekce potrubí kamerou a strojní čištění odpadů. Firma s dvacetiletou tradicí.",
   url: site.url,
   telephone: site.phone,
   email: site.email,

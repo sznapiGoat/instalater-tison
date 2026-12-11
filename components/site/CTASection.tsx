@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 
 export function CTASection({
   title = "Zavolejte, přijedeme se podívat",
-  body = "Popište do telefonu, co se děje, a domluvíme termín. Nezávaznou cenovou nabídku dostanete rovnou na místě.",
+  body = "Popište do telefonu, co se děje, a domluvíme termín. Nezávaznou cenovou nabídku dostanete rovnou na místě.",
 }: {
   title?: string;
   body?: string;
@@ -18,7 +18,7 @@ export function CTASection({
       <div className="shell relative py-20 sm:py-24">
         <Reveal className="max-w-2xl">
           <h2 className="display-lg text-white">{title}</h2>
-          <p className="mt-5 text-[1.0625rem] leading-relaxed text-white/70 sm:text-lg">{body}</p>
+          <p className="mt-5 text-base leading-relaxed text-white/70 sm:text-lg">{body}</p>
         </Reveal>
 
         <Reveal delay={0.1} className="mt-9 flex flex-wrap items-center gap-3">
