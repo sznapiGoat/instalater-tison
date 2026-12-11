@@ -59,7 +59,7 @@ export function Footer() {
           <h2 className="font-display text-base font-semibold text-white">
             Kde pracujeme
           </h2>
-          <p className="mt-4 text-sm leading-relaxed">{areaServed.join(", ")} a další obce v okolí.</p>
+          <p className="mt-4 text-sm leading-relaxed">{areaServed.join(", ")} a další obce v okolí.</p>
           <ul className="mt-5 space-y-2 text-sm">
             <li>
               <Link href="/o-nas" className="transition-colors hover:text-white">
@@ -80,7 +80,7 @@ export function Footer() {
         <p>
           © {new Date().getFullYear()} {site.legalName}, {site.name}
         </p>
-        <p>Ukázkový web. Ceny a rozsah prací potvrdíme vždy na místě.</p>
+        <p>Ukázkový web. Ceny a rozsah prací potvrdíme vždy na místě.</p>
       </div>
       <div className="h-[calc(3.6rem+env(safe-area-inset-bottom))] lg:hidden" aria-hidden />
     </footer>

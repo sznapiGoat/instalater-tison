@@ -74,7 +74,7 @@ export function TrustSection() {
             <Counter to={site.years} />
           </motion.p>
           <p className="mt-1 font-display text-2xl font-bold text-ink sm:text-3xl">
-            let v oboru
+            let v oboru
           </p>
 
           <div className="mt-8 border-t border-line pt-6">

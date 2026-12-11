@@ -76,8 +76,8 @@ export default function AboutPage() {
           </h1>
           <p className="mt-6 max-w-[60ch] text-base leading-relaxed text-white/70 sm:text-lg">
             Za volantem, s klíčem i s kamerou je
-            Miroslav Tisoň. Děláme vodu, topení, plyn a kanalizaci v{" "}
-            {site.cityLocative} a širokém okolí, vzdálenější zakázky po domluvě.
+            Miroslav Tisoň. Děláme vodu, topení, plyn a kanalizaci v{" "}
+            {site.cityLocative} a širokém okolí, vzdálenější zakázky po domluvě.
           </p>
         </div>
         <div className="stripe h-[5px] w-full" aria-hidden />
@@ -150,7 +150,7 @@ export default function AboutPage() {
             </ul>
             <p className="mt-8 text-base leading-relaxed text-steel">
               <span className="font-semibold text-ink">Kde pracujeme: </span>
-              {areaServed.join(", ")} a další obce v okolí. Vzdálenější zakázky
+              {areaServed.join(", ")} a další obce v okolí. Vzdálenější zakázky
               po domluvě.
             </p>
           </div>

@@ -49,7 +49,7 @@ export function CTASection({
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-azure" />
               <span className="text-white/80">
-                {site.city} a široké okolí
+                {site.city} a široké okolí
               </span>
             </li>
           </ul>

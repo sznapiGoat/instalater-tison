@@ -251,7 +251,7 @@ export function Header() {
                 ))}
               </ul>
               <p className="mt-8 text-sm text-steel">
-                {site.city} a široké okolí
+                {site.city} a široké okolí
                 <br />
                 <a href={site.emailHref} className="underline underline-offset-4">
                   {site.email}
