@@ -20,10 +20,10 @@ export function Footer() {
           <h2 id="footer-sluzby" className="font-display text-base font-semibold text-white">
             Služby
           </h2>
-          <ul className="mt-4 space-y-2 text-sm">
+          <ul className="mt-2 text-sm">
             {services.map((s) => (
               <li key={s.slug}>
-                <Link href={`/${s.slug}`} className="transition-colors hover:text-white">
+                <Link href={`/${s.slug}`} className="inline-flex min-h-11 items-center transition-colors hover:text-white">
                   {s.name}
                 </Link>
               </li>
@@ -35,14 +35,14 @@ export function Footer() {
           <h2 className="font-display text-base font-semibold text-white">
             Kontakt
           </h2>
-          <ul className="mt-4 space-y-2 text-sm">
+          <ul className="mt-2 text-sm">
             <li>
-              <a href={site.phoneHref} className="transition-colors hover:text-white">
+              <a href={site.phoneHref} className="inline-flex min-h-11 items-center transition-colors hover:text-white">
                 {site.phone}
               </a>
             </li>
             <li>
-              <a href={site.emailHref} className="break-all transition-colors hover:text-white">
+              <a href={site.emailHref} className="inline-flex min-h-11 items-center break-all transition-colors hover:text-white">
                 {site.email}
               </a>
             </li>
@@ -60,14 +60,14 @@ export function Footer() {
             Kde pracujeme
           </h2>
           <p className="mt-4 text-sm leading-relaxed">{areaServed.join(", ")} a další obce v okolí.</p>
-          <ul className="mt-5 space-y-2 text-sm">
+          <ul className="mt-3 text-sm">
             <li>
-              <Link href="/o-nas" className="transition-colors hover:text-white">
+              <Link href="/o-nas" className="inline-flex min-h-11 items-center transition-colors hover:text-white">
                 O nás
               </Link>
             </li>
             <li>
-              <Link href="/kontakt" className="transition-colors hover:text-white">
+              <Link href="/kontakt" className="inline-flex min-h-11 items-center transition-colors hover:text-white">
                 Kontakt
               </Link>
             </li>
