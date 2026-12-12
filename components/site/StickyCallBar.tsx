@@ -21,7 +21,8 @@ export function StickyCallBar() {
   return (
     <AnimatePresence>
       {show && (
-        <motion.div
+        <motion.aside
+          aria-label="Rychlý kontakt"
           initial={reduced ? { opacity: 0 } : { y: "100%" }}
           animate={reduced ? { opacity: 1 } : { y: 0 }}
           exit={reduced ? { opacity: 0 } : { y: "100%", transition: { duration: 0.2, ease: [0.4, 0, 1, 1] } }}
@@ -45,7 +46,7 @@ export function StickyCallBar() {
               <Mail className="h-5 w-5" />
             </a>
           </div>
-        </motion.div>
+        </motion.aside>
       )}
     </AnimatePresence>
   );
